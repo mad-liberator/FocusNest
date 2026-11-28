@@ -1,6 +1,6 @@
 # FocusNest - study timer & challenges
 
-A mobile study-time tracker inspired by the *concept* of Lilo - Study Timer & Challenges (not affiliated with it; no code, logo or assets were copied). Built as a university project following a "cahier des charges" for a **self-hosted** app: everything runs on your own machine, with no cloud service.
+A mobile study-time tracker inspired by the *concept* of Lilo - Study Timer & Challenges (not affiliated with it; no code, logo or assets were copied). Built as a university project for a **self-hosted** app: everything runs on your own machine, with no cloud service.
 
 ## Features (implemented)
 
