@@ -1,0 +1,27 @@
+# secrets
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+key.properties
+# database dumps / backups
+backups/
+*.dump
+*.sql
+# builds
+backend/bin/
+backend/obj/
+*.apk
+*.aab
+app/build/
+app/.dart_tool/
+app/.idea/
+app/android/.gradle/
+app/android/local.properties
+# editors / OS
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
